@@ -1,0 +1,797 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 13 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 416 >>
+stream
+BT /F2 16 Tf 1 0 0 1 42.00 795.00 Tm (Relatório explicativo — Loja de Roupa) Tj ET
+BT /F1 10 Tf 1 0 0 1 42.00 768.00 Tm (Entidade principal: Fornecedor) Tj ET
+BT /F1 8 Tf 1 0 0 1 42.00 746.00 Tm (Linhas vazias omitidas; a numeração corresponde à linha original do arquivo Java.) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2936 >>
+stream
+BT /F2 14 Tf 1 0 0 1 42.00 795.00 Tm (Arquivo: Conexao.java) Tj ET
+BT /F1 8 Tf 1 0 0 1 42.00 771.00 Tm (Projeto: Loja de Roupa | Código-fonte Java) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 753.00 Tm (1 - import java.sql.Connection; // Disponibiliza Connection, o objeto que representa a sessão aberta com o SQLite; o DAO usa) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 743.00 Tm (essa sessão para preparar e executar comandos SQL.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 730.00 Tm (2 - import java.sql.DriverManager; // Disponibiliza DriverManager; a chamada DriverManager.getConnection\(URL\) usa essa classe) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 720.00 Tm (para obter uma conexão JDBC com o driver SQLite.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 707.00 Tm (3 - import java.sql.SQLException; // Disponibiliza SQLException, tipo específico das falhas da API JDBC; os blocos catch deste) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 697.00 Tm (programa recebem esse tipo para informar erros de conexão e de operações no banco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 684.00 Tm (4 - public class Conexao { // Declara a classe pública Conexao, que concentra a URL do banco SQLite e o método responsável por) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 674.00 Tm (abrir a conexão JDBC.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 661.00 Tm (5 - private static final String URL = "jdbc:sqlite:sistema.db"; // Declara a constante URL: private restringe o acesso à) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 651.00 Tm (classe Conexao, static faz o valor pertencer à classe e final impede reatribuição. O endereço jdbc:sqlite:sistema.db indica ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 641.00 Tm (JDBC que o banco é o arquivo sistema.db.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 628.00 Tm (6 - public static Connection conectar\(\) throws SQLException { // Declara conectar\(\) como método público e estático, que pode) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 618.00 Tm (ser chamado por Conexao.conectar\(\) sem criar um objeto Conexao; retorna Connection e informa que pode ocorrer SQLException.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 605.00 Tm (7 - return DriverManager.getConnection\(URL\); // Chama getConnection passando a URL JDBC; o driver SQLite abre uma conexão com) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 595.00 Tm (sistema.db e o return entrega esse objeto Connection ao método que solicitou acesso ao banco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 582.00 Tm (8 - } // Encerra o corpo do método `public static Connection conectar\(\) throws SQLException`; a execução desse método termina) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 572.00 Tm (neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 559.00 Tm (9 - } // Encerra o corpo da classe declarada em `public class Conexao {`; depois desta chave não pertencem mais à classe os) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 549.00 Tm (campos e métodos definidos acima.) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 9668 >>
+stream
+BT /F2 14 Tf 1 0 0 1 42.00 795.00 Tm (Arquivo: Fornecedor.java) Tj ET
+BT /F1 8 Tf 1 0 0 1 42.00 771.00 Tm (Projeto: Loja de Roupa | Código-fonte Java) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 753.00 Tm (1 - import java.sql.Date; // Disponibiliza Date do JDBC, usado para representar datas e converter texto no formato AAAA-MM-DD) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 743.00 Tm (antes de gravar ou ler o campo de data.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 730.00 Tm (2 - public class Fornecedor { // Declara a classe pública Fornecedor, que define o modelo de dados de um registro; cada objeto) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 720.00 Tm (dessa classe reúne o ID e os campos cadastrados para uma ocorrência no banco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 707.00 Tm (3 - private int id; // Declara o atributo id como inteiro privado; ele guarda a chave primária gerada pelo SQLite para) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 697.00 Tm (identificar individualmente cada registro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 684.00 Tm (4 - private String razaoSocial; // Declara o atributo `razaoSocial` do tipo `String`; neste projeto ele armazena razão social) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 674.00 Tm (\(nome da empresa\) de um\(a\) Fornecedor. O valor fica dentro do objeto e é enviado ao DAO quando o registro é salvo ou) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 664.00 Tm (atualizado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 651.00 Tm (5 - private String cnpj; // Declara o atributo `cnpj` do tipo `String`; neste projeto ele armazena cnpj de um\(a\) Fornecedor. O) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 641.00 Tm (valor fica dentro do objeto e é enviado ao DAO quando o registro é salvo ou atualizado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 628.00 Tm (6 - private String telefone; // Declara o atributo `telefone` do tipo `String`; neste projeto ele armazena telefone de um\(a\)) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 618.00 Tm (Fornecedor. O valor fica dentro do objeto e é enviado ao DAO quando o registro é salvo ou atualizado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 605.00 Tm (7 - private String cidade; // Declara o atributo `cidade` do tipo `String`; neste projeto ele armazena cidade de um\(a\)) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 595.00 Tm (Fornecedor. O valor fica dentro do objeto e é enviado ao DAO quando o registro é salvo ou atualizado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 582.00 Tm (8 - private int prazoEntregaDias; // Declara o atributo `prazoEntregaDias` do tipo `int`; neste projeto ele armazena prazo de) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 572.00 Tm (entrega \(dias\) de um\(a\) Fornecedor. O valor fica dentro do objeto e é enviado ao DAO quando o registro é salvo ou atualizado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 559.00 Tm (9 - private double valorMedioCompra; // Declara o atributo `valorMedioCompra` do tipo `double`; neste projeto ele armazena) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 549.00 Tm (valor média por compra de um\(a\) Fornecedor. O valor fica dentro do objeto e é enviado ao DAO quando o registro é salvo ou) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 539.00 Tm (atualizado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 526.00 Tm (10 - private Date dataCadastro; // Declara o atributo `dataCadastro` do tipo `Date`; neste projeto ele armazena data do) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 516.00 Tm (cadastro de um\(a\) Fornecedor. O valor fica dentro do objeto e é enviado ao DAO quando o registro é salvo ou atualizado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 503.00 Tm (11 - public Fornecedor\(int id, String razaoSocial, String cnpj, String telefone, String cidade, int prazoEntregaDias, double) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 493.00 Tm (valorMedioCompra, Date dataCadastro\) { // Declara o método `Fornecedor`; sua assinatura informa o tipo de retorno, o nome e os) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 483.00 Tm (parâmetros recebidos para executar a tarefa indicada pelo método.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 470.00 Tm (12 - this.id = id; // Atribui o parâmetro `id` ao atributo `id` do objeto atual \(`this`\); assim o valor recebido pelo) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 460.00 Tm (construtor fica armazenado no registro que está sendo criado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 447.00 Tm (13 - this.razaoSocial = razaoSocial; // Atribui o parâmetro `razaoSocial` ao atributo `razaoSocial` do objeto atual \(`this`\);) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 437.00 Tm (assim o valor recebido pelo construtor fica armazenado no registro que está sendo criado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 424.00 Tm (14 - this.cnpj = cnpj; // Atribui o parâmetro `cnpj` ao atributo `cnpj` do objeto atual \(`this`\); assim o valor recebido pelo) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 414.00 Tm (construtor fica armazenado no registro que está sendo criado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 401.00 Tm (15 - this.telefone = telefone; // Atribui o parâmetro `telefone` ao atributo `telefone` do objeto atual \(`this`\); assim o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 391.00 Tm (valor recebido pelo construtor fica armazenado no registro que está sendo criado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 378.00 Tm (16 - this.cidade = cidade; // Atribui o parâmetro `cidade` ao atributo `cidade` do objeto atual \(`this`\); assim o valor) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 368.00 Tm (recebido pelo construtor fica armazenado no registro que está sendo criado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 355.00 Tm (17 - this.prazoEntregaDias = prazoEntregaDias; // Atribui o parâmetro `prazoEntregaDias` ao atributo `prazoEntregaDias` do) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 345.00 Tm (objeto atual \(`this`\); assim o valor recebido pelo construtor fica armazenado no registro que está sendo criado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 332.00 Tm (18 - this.valorMedioCompra = valorMedioCompra; // Atribui o parâmetro `valorMedioCompra` ao atributo `valorMedioCompra` do) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 322.00 Tm (objeto atual \(`this`\); assim o valor recebido pelo construtor fica armazenado no registro que está sendo criado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 309.00 Tm (19 - this.dataCadastro = dataCadastro; // Atribui o parâmetro `dataCadastro` ao atributo `dataCadastro` do objeto atual) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 299.00 Tm (\(`this`\); assim o valor recebido pelo construtor fica armazenado no registro que está sendo criado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 286.00 Tm (20 - } // Encerra o corpo do método `public Fornecedor\(int id, String razaoSocial, String cnpj, String telefone, String) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 276.00 Tm (cidade, int prazoEntregaDias, double valorMedioCompra, Date dataCadastro\)`; a execução desse método termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 263.00 Tm (21 - public int getId\(\) { return id; } // Declara um método de leitura que retorna o atributo `id` do objeto; o tipo `int`) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 253.00 Tm (indica o tipo de dado devolvido. Ele permite que o DAO e a interface consultem esse valor sem acessar diretamente o campo) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 243.00 Tm (privado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 230.00 Tm (22 - public String getRazaoSocial\(\) { return razaoSocial; } // Declara um método de leitura que retorna o atributo) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 220.00 Tm (`razaoSocial` do objeto; o tipo `String` indica o tipo de dado devolvido. Ele permite que o DAO e a interface consultem esse) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 210.00 Tm (valor sem acessar diretamente o campo privado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 197.00 Tm (23 - public String getCnpj\(\) { return cnpj; } // Declara um método de leitura que retorna o atributo `cnpj` do objeto; o tipo) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 187.00 Tm (`String` indica o tipo de dado devolvido. Ele permite que o DAO e a interface consultem esse valor sem acessar diretamente o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 177.00 Tm (campo privado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 164.00 Tm (24 - public String getTelefone\(\) { return telefone; } // Declara um método de leitura que retorna o atributo `telefone` do) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 154.00 Tm (objeto; o tipo `String` indica o tipo de dado devolvido. Ele permite que o DAO e a interface consultem esse valor sem acessar) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 144.00 Tm (diretamente o campo privado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 131.00 Tm (25 - public String getCidade\(\) { return cidade; } // Declara um método de leitura que retorna o atributo `cidade` do objeto; o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 121.00 Tm (tipo `String` indica o tipo de dado devolvido. Ele permite que o DAO e a interface consultem esse valor sem acessar) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 111.00 Tm (diretamente o campo privado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 98.00 Tm (26 - public int getPrazoEntregaDias\(\) { return prazoEntregaDias; } // Declara um método de leitura que retorna o atributo) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 88.00 Tm (`prazoEntregaDias` do objeto; o tipo `int` indica o tipo de dado devolvido. Ele permite que o DAO e a interface consultem esse) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 78.00 Tm (valor sem acessar diretamente o campo privado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 65.00 Tm (27 - public double getValorMedioCompra\(\) { return valorMedioCompra; } // Declara um método de leitura que retorna o atributo) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 55.00 Tm (`valorMedioCompra` do objeto; o tipo `double` indica o tipo de dado devolvido. Ele permite que o DAO e a interface consultem) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 45.00 Tm (esse valor sem acessar diretamente o campo privado.) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 884 >>
+stream
+BT /F2 10 Tf 1 0 0 1 42.00 795.00 Tm (Loja de Roupa — continuação) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 773.00 Tm (28 - public Date getDataCadastro\(\) { return dataCadastro; } // Declara um método de leitura que retorna o atributo) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 763.00 Tm (`dataCadastro` do objeto; o tipo `Date` indica o tipo de dado devolvido. Ele permite que o DAO e a interface consultem esse) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 753.00 Tm (valor sem acessar diretamente o campo privado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 740.00 Tm (29 - } // Encerra o corpo da classe declarada em `public class Fornecedor {`; depois desta chave não pertencem mais à classe) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 730.00 Tm (os campos e métodos definidos acima.) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 9215 >>
+stream
+BT /F2 14 Tf 1 0 0 1 42.00 795.00 Tm (Arquivo: FornecedorDAO.java) Tj ET
+BT /F1 8 Tf 1 0 0 1 42.00 771.00 Tm (Projeto: Loja de Roupa | Código-fonte Java) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 753.00 Tm (1 - import java.sql.Connection; // Disponibiliza Connection, o objeto que representa a sessão aberta com o SQLite; o DAO usa) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 743.00 Tm (essa sessão para preparar e executar comandos SQL.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 730.00 Tm (2 - import java.sql.PreparedStatement; // Disponibiliza PreparedStatement, que executa SQL com marcadores ?; o DAO preenche) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 720.00 Tm (cada marcador com setString, setInt ou setDouble, separando os dados do comando SQL.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 707.00 Tm (3 - import java.sql.ResultSet; // Disponibiliza ResultSet, cursor que percorre as linhas retornadas pelo SELECT; o método) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 697.00 Tm (mapear lê os valores de cada coluna desse resultado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 684.00 Tm (4 - import java.sql.SQLException; // Disponibiliza SQLException, tipo específico das falhas da API JDBC; os blocos catch deste) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 674.00 Tm (programa recebem esse tipo para informar erros de conexão e de operações no banco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 661.00 Tm (5 - import java.sql.Statement; // Disponibiliza Statement, usado aqui para executar o CREATE TABLE que não recebe valores) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 651.00 Tm (variáveis.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 638.00 Tm (6 - import java.sql.Date; // Disponibiliza Date do JDBC, usado para representar datas e converter texto no formato AAAA-MM-DD) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 628.00 Tm (antes de gravar ou ler o campo de data.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 615.00 Tm (7 - import java.util.ArrayList; // Disponibiliza ArrayList, lista que aumenta de tamanho conforme os registros encontrados são) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 605.00 Tm (adicionados durante a consulta.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 592.00 Tm (8 - import java.util.List; // Disponibiliza a interface List, tipo usado no retorno de listar\(\) e na variável registros para) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 582.00 Tm (trabalhar com uma sequência de objetos da entidade.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 569.00 Tm (9 - public class FornecedorDAO { // Declara a classe pública Fornecedor, que define o modelo de dados de um registro; cada) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 559.00 Tm (objeto dessa classe reúne o ID e os campos cadastrados para uma ocorrência no banco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 546.00 Tm (10 - public FornecedorDAO\(\) { // Declara o construtor do DAO; ao criar o objeto DAO, ele chama criarTabela\(\) para garantir que) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 536.00 Tm (a tabela da entidade exista antes das operações CRUD.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 523.00 Tm (11 - criarTabela\(\); // Chama criarTabela\(\) no construtor do DAO; isso verifica e cria a tabela SQLite da entidade antes de) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 513.00 Tm (qualquer cadastro, consulta, edição ou exclusão.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 500.00 Tm (12 - } // Encerra o corpo do método `public FornecedorDAO\(\)`; a execução desse método termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 487.00 Tm (13 - private void criarTabela\(\) { // Inicia o bloco de código associado à declaração ou estrutura de controle escrita nesta) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 477.00 Tm (linha; as instruções seguintes pertencem a esse escopo até seu encerramento.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 464.00 Tm (14 - String sql = "CREATE TABLE IF NOT EXISTS fornecedors \(id INTEGER PRIMARY KEY AUTOINCREMENT, razaoSocial TEXT NOT NULL,) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 454.00 Tm (cnpj TEXT NOT NULL, telefone TEXT NOT NULL, cidade TEXT NOT NULL, prazoEntregaDias INTEGER NOT NULL, valorMedioCompra REAL NOT) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 444.00 Tm (NULL, dataCadastro TEXT NOT NULL\)"; // Define o comando SQL que cria a tabela somente se ela ainda não existir; cada campo) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 434.00 Tm (recebe o tipo SQL correspondente e o ID é chave primária autoincrementada.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 421.00 Tm (15 - try \(Connection conexao = Conexao.conectar\(\); // Inicia um bloco try-with-resources; os recursos JDBC declarados nos) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 411.00 Tm (parênteses são fechados automaticamente ao terminar o bloco, inclusive se ocorrer erro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 398.00 Tm (16 - Statement comando = conexao.createStatement\(\)\) { // Cria um Statement para executar o comando SQL de criação da tabela,) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 388.00 Tm (que não precisa de parâmetros variáveis.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 375.00 Tm (17 - comando.execute\(sql\); // Executa o texto SQL armazenado em sql usando o Statement; neste ponto é executado o CREATE TABLE) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 365.00 Tm (que prepara a tabela da entidade no arquivo do banco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 352.00 Tm (18 - } catch \(SQLException e\) { // Fecha o bloco try anterior e inicia o tratamento de uma SQLException; a variável e recebe a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 342.00 Tm (falha JDBC para que a aplicação apresente uma mensagem em vez de terminar sem tratamento.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 329.00 Tm (19 - throw new RuntimeException\("Não foi possível preparar o banco de dados: " + e.getMessage\(\), e\); // Lança uma exceção de) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 319.00 Tm (execução com uma mensagem sobre a falha ao preparar o banco e mantém a SQLException original como causa para diagnóstico.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 306.00 Tm (20 - } // Encerra o bloco iniciado por `Statement comando = conexao.createStatement\(\)\) {`; as instruções seguintes passam a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 296.00 Tm (pertencer ao nível externo desse bloco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 283.00 Tm (21 - } // Encerra o corpo do método `private void criarTabela\(\)`; a execução desse método termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 270.00 Tm (22 - public void cadastrar\(Fornecedor item\) throws SQLException { // Declara cadastrar\(item\), que recebe o objeto preenchido) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 260.00 Tm (pelo formulário e grava seus campos na tabela usando INSERT.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 247.00 Tm (23 - String sql = "INSERT INTO fornecedors \(razaoSocial, cnpj, telefone, cidade, prazoEntregaDias, valorMedioCompra,) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 237.00 Tm (dataCadastro\) VALUES \(?, ?, ?, ?, ?, ?, ?\)"; // Monta o comando SQL INSERT que adiciona uma nova linha à tabela; os sinais ?) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 227.00 Tm (serão preenchidos separadamente com os valores do objeto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 214.00 Tm (24 - try \(Connection conexao = Conexao.conectar\(\); // Inicia um bloco try-with-resources; os recursos JDBC declarados nos) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 204.00 Tm (parênteses são fechados automaticamente ao terminar o bloco, inclusive se ocorrer erro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 191.00 Tm (25 - PreparedStatement comando = conexao.prepareStatement\(sql\)\) { // Cria um PreparedStatement a partir do SQL definido; os) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 181.00 Tm (marcadores ? ainda serão preenchidos com os valores do objeto antes da execução.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 168.00 Tm (26 - comando.setString\(1, item.getRazaoSocial\(\)\); // Preenche o parâmetro número 1 do PreparedStatement com) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 158.00 Tm (`item.getRazaoSocial\(\)` usando `setString`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 148.00 Tm (concatenar o dado diretamente ao comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 135.00 Tm (27 - comando.setString\(2, item.getCnpj\(\)\); // Preenche o parâmetro número 2 do PreparedStatement com `item.getCnpj\(\)` usando) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 125.00 Tm (`setString`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem concatenar o dado diretamente ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 115.00 Tm (comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 102.00 Tm (28 - comando.setString\(3, item.getTelefone\(\)\); // Preenche o parâmetro número 3 do PreparedStatement com `item.getTelefone\(\)`) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 92.00 Tm (usando `setString`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem concatenar o dado diretamente ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 82.00 Tm (comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 69.00 Tm (29 - comando.setString\(4, item.getCidade\(\)\); // Preenche o parâmetro número 4 do PreparedStatement com `item.getCidade\(\)`) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 59.00 Tm (usando `setString`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem concatenar o dado diretamente ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 49.00 Tm (comando.) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 5) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 9134 >>
+stream
+BT /F2 10 Tf 1 0 0 1 42.00 795.00 Tm (Loja de Roupa — continuação) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 773.00 Tm (30 - comando.setInt\(5, item.getPrazoEntregaDias\(\)\); // Preenche o parâmetro número 5 do PreparedStatement com) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 763.00 Tm (`item.getPrazoEntregaDias\(\)` usando `setInt`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 753.00 Tm (concatenar o dado diretamente ao comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 740.00 Tm (31 - comando.setDouble\(6, item.getValorMedioCompra\(\)\); // Preenche o parâmetro número 6 do PreparedStatement com) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 730.00 Tm (`item.getValorMedioCompra\(\)` usando `setDouble`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 720.00 Tm (concatenar o dado diretamente ao comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 707.00 Tm (32 - comando.setString\(7, item.getDataCadastro\(\).toString\(\)\); // Preenche o parâmetro número 7 do PreparedStatement com) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 697.00 Tm (`item.getDataCadastro\(\).toString\(\)` usando `setString`; isso associa o valor do atributo ao marcador ? correspondente no SQL) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 687.00 Tm (sem concatenar o dado diretamente ao comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 674.00 Tm (33 - comando.executeUpdate\(\); // Executa no banco o comando INSERT, UPDATE ou DELETE preparado; o método retorna a quantidade) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 664.00 Tm (de linhas afetadas, embora aqui esse número não seja armazenado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 651.00 Tm (34 - } // Encerra o bloco iniciado por `PreparedStatement comando = conexao.prepareStatement\(sql\)\) {`; as instruções seguintes) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 641.00 Tm (passam a pertencer ao nível externo desse bloco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 628.00 Tm (35 - } // Encerra o corpo do método `public void cadastrar\(Fornecedor item\) throws SQLException`; a execução desse método) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 618.00 Tm (termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 605.00 Tm (36 - public List<Fornecedor> listar\(\) throws SQLException { // Declara listar\(\), que consulta todos os registros da tabela e) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 595.00 Tm (devolve uma List de objetos da entidade para a tela principal.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 582.00 Tm (37 - List<Fornecedor> registros = new ArrayList<>\(\); // Cria uma lista vazia que receberá os objetos convertidos a partir das) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 572.00 Tm (linhas encontradas no ResultSet.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 559.00 Tm (38 - String sql = "SELECT * FROM fornecedors ORDER BY id"; // Monta o comando SELECT para recuperar todas as colunas e todos) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 549.00 Tm (os registros da tabela, ordenando o resultado pelo ID.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 536.00 Tm (39 - try \(Connection conexao = Conexao.conectar\(\); // Inicia um bloco try-with-resources; os recursos JDBC declarados nos) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 526.00 Tm (parênteses são fechados automaticamente ao terminar o bloco, inclusive se ocorrer erro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 513.00 Tm (40 - PreparedStatement comando = conexao.prepareStatement\(sql\); // Cria um PreparedStatement a partir do SQL definido; os) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 503.00 Tm (marcadores ? ainda serão preenchidos com os valores do objeto antes da execução.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 490.00 Tm (41 - ResultSet resultado = comando.executeQuery\(\)\) { // Executa o SELECT e guarda as linhas retornadas em um ResultSet, que) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 480.00 Tm (será percorrido para reconstruir os objetos.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 467.00 Tm (42 - while \(resultado.next\(\)\) { // Avança o cursor do ResultSet para a próxima linha; retorna true enquanto houver registro e) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 457.00 Tm (false quando a consulta terminar.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 444.00 Tm (43 - registros.add\(mapear\(resultado\)\); // Adiciona à lista registros o objeto criado a partir da linha atual do resultado SQL,) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 434.00 Tm (acumulando os registros que serão devolvidos à interface.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 421.00 Tm (44 - } // Encerra o laço while; termina a repetição que percorre os resultados da consulta.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 408.00 Tm (45 - } // Encerra o bloco iniciado por `ResultSet resultado = comando.executeQuery\(\)\) {`; as instruções seguintes passam a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 398.00 Tm (pertencer ao nível externo desse bloco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 385.00 Tm (46 - return registros; // Devolve o valor ou objeto indicado ao método que chamou esta rotina e encerra a execução do método) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 375.00 Tm (atual.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 362.00 Tm (47 - } // Encerra o corpo do método `public List<Fornecedor> listar\(\) throws SQLException`; a execução desse método termina) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 352.00 Tm (neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 339.00 Tm (48 - public void atualizar\(Fornecedor item\) throws SQLException { // Declara atualizar\(item\), que recebe o objeto editado e) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 329.00 Tm (altera no banco as colunas correspondentes ao registro identificado pelo ID.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 316.00 Tm (49 - String sql = "UPDATE fornecedors SET razaoSocial = ?, cnpj = ?, telefone = ?, cidade = ?, prazoEntregaDias = ?,) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 306.00 Tm (valorMedioCompra = ?, dataCadastro = ? WHERE id = ?"; // Monta o comando SQL UPDATE que altera as colunas do registro; a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 296.00 Tm (condição WHERE id = ? limita a alteração ao registro cujo ID for informado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 283.00 Tm (50 - try \(Connection conexao = Conexao.conectar\(\); // Inicia um bloco try-with-resources; os recursos JDBC declarados nos) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 273.00 Tm (parênteses são fechados automaticamente ao terminar o bloco, inclusive se ocorrer erro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 260.00 Tm (51 - PreparedStatement comando = conexao.prepareStatement\(sql\)\) { // Cria um PreparedStatement a partir do SQL definido; os) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 250.00 Tm (marcadores ? ainda serão preenchidos com os valores do objeto antes da execução.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 237.00 Tm (52 - comando.setString\(1, item.getRazaoSocial\(\)\); // Preenche o parâmetro número 1 do PreparedStatement com) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 227.00 Tm (`item.getRazaoSocial\(\)` usando `setString`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 217.00 Tm (concatenar o dado diretamente ao comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 204.00 Tm (53 - comando.setString\(2, item.getCnpj\(\)\); // Preenche o parâmetro número 2 do PreparedStatement com `item.getCnpj\(\)` usando) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 194.00 Tm (`setString`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem concatenar o dado diretamente ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 184.00 Tm (comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 171.00 Tm (54 - comando.setString\(3, item.getTelefone\(\)\); // Preenche o parâmetro número 3 do PreparedStatement com `item.getTelefone\(\)`) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 161.00 Tm (usando `setString`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem concatenar o dado diretamente ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 151.00 Tm (comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 138.00 Tm (55 - comando.setString\(4, item.getCidade\(\)\); // Preenche o parâmetro número 4 do PreparedStatement com `item.getCidade\(\)`) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 128.00 Tm (usando `setString`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem concatenar o dado diretamente ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 118.00 Tm (comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 105.00 Tm (56 - comando.setInt\(5, item.getPrazoEntregaDias\(\)\); // Preenche o parâmetro número 5 do PreparedStatement com) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 95.00 Tm (`item.getPrazoEntregaDias\(\)` usando `setInt`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 85.00 Tm (concatenar o dado diretamente ao comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 72.00 Tm (57 - comando.setDouble\(6, item.getValorMedioCompra\(\)\); // Preenche o parâmetro número 6 do PreparedStatement com) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 62.00 Tm (`item.getValorMedioCompra\(\)` usando `setDouble`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 52.00 Tm (concatenar o dado diretamente ao comando.) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 6) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 7345 >>
+stream
+BT /F2 10 Tf 1 0 0 1 42.00 795.00 Tm (Loja de Roupa — continuação) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 773.00 Tm (58 - comando.setString\(7, item.getDataCadastro\(\).toString\(\)\); // Preenche o parâmetro número 7 do PreparedStatement com) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 763.00 Tm (`item.getDataCadastro\(\).toString\(\)` usando `setString`; isso associa o valor do atributo ao marcador ? correspondente no SQL) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 753.00 Tm (sem concatenar o dado diretamente ao comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 740.00 Tm (59 - comando.setInt\(8, item.getId\(\)\); // Preenche o parâmetro número 8 do PreparedStatement com `item.getId\(\)` usando) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 730.00 Tm (`setInt`; isso associa o valor do atributo ao marcador ? correspondente no SQL sem concatenar o dado diretamente ao comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 717.00 Tm (60 - comando.executeUpdate\(\); // Executa no banco o comando INSERT, UPDATE ou DELETE preparado; o método retorna a quantidade) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 707.00 Tm (de linhas afetadas, embora aqui esse número não seja armazenado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 694.00 Tm (61 - } // Encerra o bloco iniciado por `PreparedStatement comando = conexao.prepareStatement\(sql\)\) {`; as instruções seguintes) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 684.00 Tm (passam a pertencer ao nível externo desse bloco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 671.00 Tm (62 - } // Encerra o corpo do método `public void atualizar\(Fornecedor item\) throws SQLException`; a execução desse método) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 661.00 Tm (termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 648.00 Tm (63 - public void excluir\(int id\) throws SQLException { // Declara excluir\(id\), que recebe o identificador do registro) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 638.00 Tm (selecionado e executa DELETE para removê-lo da tabela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 625.00 Tm (64 - String sql = "DELETE FROM fornecedors WHERE id = ?"; // Monta o comando SQL DELETE para excluir da tabela somente a linha) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 615.00 Tm (cujo ID corresponder ao parâmetro informado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 602.00 Tm (65 - try \(Connection conexao = Conexao.conectar\(\); // Inicia um bloco try-with-resources; os recursos JDBC declarados nos) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 592.00 Tm (parênteses são fechados automaticamente ao terminar o bloco, inclusive se ocorrer erro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 579.00 Tm (66 - PreparedStatement comando = conexao.prepareStatement\(sql\)\) { // Cria um PreparedStatement a partir do SQL definido; os) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 569.00 Tm (marcadores ? ainda serão preenchidos com os valores do objeto antes da execução.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 556.00 Tm (67 - comando.setInt\(1, id\); // Preenche o parâmetro número 1 do PreparedStatement com `id` usando `setInt`; isso associa o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 546.00 Tm (valor do atributo ao marcador ? correspondente no SQL sem concatenar o dado diretamente ao comando.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 533.00 Tm (68 - comando.executeUpdate\(\); // Executa no banco o comando INSERT, UPDATE ou DELETE preparado; o método retorna a quantidade) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 523.00 Tm (de linhas afetadas, embora aqui esse número não seja armazenado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 510.00 Tm (69 - } // Encerra o bloco iniciado por `PreparedStatement comando = conexao.prepareStatement\(sql\)\) {`; as instruções seguintes) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 500.00 Tm (passam a pertencer ao nível externo desse bloco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 487.00 Tm (70 - } // Encerra o corpo do método `public void excluir\(int id\) throws SQLException`; a execução desse método termina neste) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 477.00 Tm (ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 464.00 Tm (71 - private Fornecedor mapear\(ResultSet resultado\) throws SQLException { // Informa na assinatura que o método pode propagar) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 454.00 Tm (SQLException; quem o chamar deve tratar essa falha com catch ou declará-la também.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 441.00 Tm (72 - return new Fornecedor\(resultado.getInt\("id"\), // Lê a coluna `id` da linha atual do ResultSet usando `getInt` e fornece) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 431.00 Tm (esse valor como argumento para construir o objeto Java.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 418.00 Tm (73 - resultado.getString\("razaoSocial"\), // Lê a coluna `razaoSocial` da linha atual do ResultSet usando `getString` e fornece) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 408.00 Tm (esse valor como argumento para construir o objeto Java.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 395.00 Tm (74 - resultado.getString\("cnpj"\), // Lê a coluna `cnpj` da linha atual do ResultSet usando `getString` e fornece esse valor) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 385.00 Tm (como argumento para construir o objeto Java.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 372.00 Tm (75 - resultado.getString\("telefone"\), // Lê a coluna `telefone` da linha atual do ResultSet usando `getString` e fornece esse) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 362.00 Tm (valor como argumento para construir o objeto Java.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 349.00 Tm (76 - resultado.getString\("cidade"\), // Lê a coluna `cidade` da linha atual do ResultSet usando `getString` e fornece esse) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 339.00 Tm (valor como argumento para construir o objeto Java.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 326.00 Tm (77 - resultado.getInt\("prazoEntregaDias"\), // Lê a coluna `prazoEntregaDias` da linha atual do ResultSet usando `getInt` e) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 316.00 Tm (fornece esse valor como argumento para construir o objeto Java.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 303.00 Tm (78 - resultado.getDouble\("valorMedioCompra"\), // Lê a coluna `valorMedioCompra` da linha atual do ResultSet usando `getDouble`) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 293.00 Tm (e fornece esse valor como argumento para construir o objeto Java.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 280.00 Tm (79 - Date.valueOf\(resultado.getString\("dataCadastro"\)\) // Lê a coluna `dataCadastro` da linha atual do ResultSet usando) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 270.00 Tm (`getString` e fornece esse valor como argumento para construir o objeto Java.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 257.00 Tm (80 - \); // Fecha a lista de argumentos do construtor `Fornecedor\(...\)` iniciado nas linhas anteriores; com isso termina a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 247.00 Tm (expressão `new Fornecedor\(...\)` que monta o objeto e completa o `return` do método mapear.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 234.00 Tm (81 - } // Encerra o corpo do método `private Fornecedor mapear\(ResultSet resultado\) throws SQLException`; a execução desse) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 224.00 Tm (método termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 211.00 Tm (82 - } // Encerra o corpo da classe declarada em `public class FornecedorDAO {`; depois desta chave não pertencem mais à) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 201.00 Tm (classe os campos e métodos definidos acima.) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 7) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 8603 >>
+stream
+BT /F2 14 Tf 1 0 0 1 42.00 795.00 Tm (Arquivo: App.java) Tj ET
+BT /F1 8 Tf 1 0 0 1 42.00 771.00 Tm (Projeto: Loja de Roupa | Código-fonte Java) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 753.00 Tm (1 - import javax.swing.DefaultListModel; // Disponibiliza DefaultListModel, o modelo que armazena as linhas de texto exibidas) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 743.00 Tm (na JList; clear\(\) e addElement\(\) alteram o conteúdo visível.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 730.00 Tm (2 - import javax.swing.JButton; // Disponibiliza JButton, componente que cria os botões Adicionar, Editar, Remover e Atualizar) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 720.00 Tm (lista da janela principal.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 707.00 Tm (3 - import javax.swing.JFrame; // Disponibiliza JFrame, classe-base da janela principal; App herda dela para ter título,) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 697.00 Tm (tamanho, fechamento e área de componentes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 684.00 Tm (4 - import javax.swing.JList; // Disponibiliza JList, componente que mostra os registros em linhas selecionáveis; cada linha) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 674.00 Tm (contém o ID e o nome/título do objeto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 661.00 Tm (5 - import javax.swing.JOptionPane; // Disponibiliza JOptionPane, usado neste programa para abrir o formulário completo de) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 651.00 Tm (cadastro/edição, exibir mensagens e confirmar exclusões.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 638.00 Tm (6 - import javax.swing.JPanel; // Disponibiliza JPanel, painel que agrupa os quatro botões da janela principal para que sejam) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 628.00 Tm (adicionados juntos à região inferior.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 615.00 Tm (7 - import javax.swing.JScrollPane; // Disponibiliza JScrollPane, contêiner com rolagem; ele envolve a JList para permitir) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 605.00 Tm (acessar registros mesmo quando a lista ultrapassa a área visível.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 592.00 Tm (8 - import javax.swing.JTextField; // Disponibiliza JTextField, campo de texto editável; o formulário cria um campo para cada) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 582.00 Tm (atributo e lê seu conteúdo quando o usuário confirma Salvar.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 569.00 Tm (9 - import javax.swing.SwingUtilities; // Disponibiliza SwingUtilities; invokeLater agenda a criação da janela na fila de) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 559.00 Tm (eventos do Swing, que é a thread responsável por atualizar a interface.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 546.00 Tm (10 - import java.sql.Date; // Disponibiliza Date do JDBC, usado para representar datas e converter texto no formato AAAA-MM-DD) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 536.00 Tm (antes de gravar ou ler o campo de data.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 523.00 Tm (11 - import java.sql.SQLException; // Disponibiliza SQLException, tipo específico das falhas da API JDBC; os blocos catch) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 513.00 Tm (deste programa recebem esse tipo para informar erros de conexão e de operações no banco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 500.00 Tm (12 - import java.util.List; // Disponibiliza a interface List, tipo usado no retorno de listar\(\) e na variável registros para) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 490.00 Tm (trabalhar com uma sequência de objetos da entidade.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 477.00 Tm (13 - public class App extends JFrame { // Declara App como classe pública e herda de JFrame; por isso a própria classe App é a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 467.00 Tm (janela que contém a lista, o título e os botões do sistema.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 454.00 Tm (14 - private final FornecedorDAO dao = new FornecedorDAO\(\); // Cria um objeto AppDAO como atributo final da janela; App) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 444.00 Tm (reutiliza esse mesmo DAO para enviar ao banco as operações de cadastro, consulta, atualização e exclusão.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 431.00 Tm (15 - private final DefaultListModel<String> modeloLista = new DefaultListModel<>\(\); // Avalia a expressão `new) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 421.00 Tm (DefaultListModel<>\(\)` e armazena o resultado em `private final DefaultListModel<String> modeloLista`; neste ponto o programa) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 411.00 Tm (guarda esse valor para utilizá-lo nas instruções seguintes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 398.00 Tm (16 - private final JList<String> lista = new JList<>\(modeloLista\); // Avalia a expressão `new JList<>\(modeloLista\)` e armazena) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 388.00 Tm (o resultado em `private final JList<String> lista`; neste ponto o programa guarda esse valor para utilizá-lo nas instruções) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 378.00 Tm (seguintes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 365.00 Tm (17 - private List<Fornecedor> registros; // Declara a variável de instância registros como uma lista de objetos App; ela) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 355.00 Tm (guarda os resultados do DAO para que a interface encontre o objeto associado à linha selecionada na JList.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 342.00 Tm (18 - public App\(\) { // Declara o construtor da janela; configura título e tamanho, posiciona a lista e os botões, associa cada) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 332.00 Tm (botão à sua ação e carrega os registros iniciais.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 319.00 Tm (19 - setTitle\("Gerenciador de Loja de Roupa"\); // Define o texto exibido na barra superior da janela, identificando o tema do) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 309.00 Tm (sistema.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 296.00 Tm (20 - setSize\(650, 450\); // Define a dimensão inicial da janela principal em pixels: primeiro a largura e depois a altura.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 283.00 Tm (21 - setDefaultCloseOperation\(JFrame.EXIT_ON_CLOSE\); // Configura o botão X da janela para encerrar a aplicação Java quando o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 273.00 Tm (usuário fechar a tela principal.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 260.00 Tm (22 - setLocationRelativeTo\(null\); // Centraliza a janela na tela; null indica que ela não deve ser posicionada em relação a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 250.00 Tm (outra janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 237.00 Tm (23 - add\(new javax.swing.JLabel\("GERENCIAMENTO DE LOJA DE ROUPA", javax.swing.SwingConstants.CENTER\), "North"\); // Adiciona o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 227.00 Tm (título na região superior da janela usando a posição North do layout padrão do JFrame; não exige importar ou declarar um) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 217.00 Tm (gerenciador de layout.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 204.00 Tm (24 - lista.setSelectionMode\(javax.swing.ListSelectionModel.SINGLE_SELECTION\); // Configura a JList para permitir selecionar) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 194.00 Tm (apenas um registro por vez, garantindo que Editar e Remover atuem sobre um único item.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 181.00 Tm (25 - add\(new JScrollPane\(lista\), "Center"\); // Adiciona a lista com rolagem na região central da janela, deixando essa área) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 171.00 Tm (para visualizar e selecionar registros.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 158.00 Tm (26 - JPanel painelBotoes = new JPanel\(\); // Cria um painel Swing com seu posicionamento padrão; ele agrupa os botões para que) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 148.00 Tm (sejam adicionados juntos à janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 135.00 Tm (27 - JButton botaoAdicionar = new JButton\("Adicionar"\); // Cria o botão `Adicionar` e define o texto que o usuário verá na) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 125.00 Tm (tela principal.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 112.00 Tm (28 - JButton botaoEditar = new JButton\("Editar"\); // Cria o botão `Editar` e define o texto que o usuário verá na tela) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 102.00 Tm (principal.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 89.00 Tm (29 - JButton botaoRemover = new JButton\("Remover"\); // Cria o botão `Remover` e define o texto que o usuário verá na tela) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 79.00 Tm (principal.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 66.00 Tm (30 - JButton botaoAtualizar = new JButton\("Atualizar lista"\); // Cria o botão `Atualizar lista` e define o texto que o usuário) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 56.00 Tm (verá na tela principal.) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 8) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 9067 >>
+stream
+BT /F2 10 Tf 1 0 0 1 42.00 795.00 Tm (Loja de Roupa — continuação) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 773.00 Tm (31 - painelBotoes.add\(botaoAdicionar\); // Insere o botão indicado no painelBotoes; assim ele passa a fazer parte do grupo de) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 763.00 Tm (comandos exibido na parte inferior da janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 750.00 Tm (32 - painelBotoes.add\(botaoEditar\); // Insere o botão indicado no painelBotoes; assim ele passa a fazer parte do grupo de) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 740.00 Tm (comandos exibido na parte inferior da janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 727.00 Tm (33 - painelBotoes.add\(botaoRemover\); // Insere o botão indicado no painelBotoes; assim ele passa a fazer parte do grupo de) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 717.00 Tm (comandos exibido na parte inferior da janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 704.00 Tm (34 - painelBotoes.add\(botaoAtualizar\); // Insere o botão indicado no painelBotoes; assim ele passa a fazer parte do grupo de) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 694.00 Tm (comandos exibido na parte inferior da janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 681.00 Tm (35 - add\(painelBotoes, "South"\); // Adiciona o painel de botões na região inferior da janela, separando os comandos da lista) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 671.00 Tm (de registros.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 658.00 Tm (36 - botaoAdicionar.addActionListener\(e -> adicionarRegistro\(\)\); // Registra um ouvinte de clique no botão; quando o usuário o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 648.00 Tm (pressiona, o Swing chama o método `adicionarRegistro\(\)` associado a essa ação.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 635.00 Tm (37 - botaoEditar.addActionListener\(e -> editarRegistro\(\)\); // Registra um ouvinte de clique no botão; quando o usuário o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 625.00 Tm (pressiona, o Swing chama o método `editarRegistro\(\)` associado a essa ação.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 612.00 Tm (38 - botaoRemover.addActionListener\(e -> removerRegistro\(\)\); // Registra um ouvinte de clique no botão; quando o usuário o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 602.00 Tm (pressiona, o Swing chama o método `removerRegistro\(\)` associado a essa ação.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 589.00 Tm (39 - botaoAtualizar.addActionListener\(e -> atualizarLista\(\)\); // Registra um ouvinte de clique no botão; quando o usuário o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 579.00 Tm (pressiona, o Swing chama o método `atualizarLista\(\)` associado a essa ação.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 566.00 Tm (40 - atualizarLista\(\); // Executa novamente a consulta e atualiza a lista visual para que a tela mostre o estado mais recente) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 556.00 Tm (do banco após a operação.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 543.00 Tm (41 - } // Encerra o corpo do método `public App\(\)`; a execução desse método termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 530.00 Tm (42 - private void atualizarLista\(\) { // Inicia o bloco de código associado à declaração ou estrutura de controle escrita nesta) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 520.00 Tm (linha; as instruções seguintes pertencem a esse escopo até seu encerramento.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 507.00 Tm (43 - modeloLista.clear\(\); // Apaga os itens antigos do modelo da JList antes de inserir novamente os registros atuais) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 497.00 Tm (consultados no banco.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 484.00 Tm (44 - try { // Inicia uma região protegida; se uma operação dentro dela lançar uma exceção prevista, o catch correspondente) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 474.00 Tm (tratará a falha.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 461.00 Tm (45 - registros = dao.listar\(\); // Chama o método listar\(\) do DAO, executa o SELECT no SQLite e guarda os objetos retornados na) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 451.00 Tm (variável registros.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 438.00 Tm (46 - for \(Fornecedor item : registros\) { // Percorre cada elemento da coleção indicada; em cada repetição, a variável) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 428.00 Tm (declarada recebe o próximo objeto para que seu conteúdo seja processado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 415.00 Tm (47 - modeloLista.addElement\("ID: " + item.getId\(\) + " | " + item.getRazaoSocial\(\)\); // Inclui na JList uma linha que combina o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 405.00 Tm (ID e o campo principal do objeto; o usuário consegue identificar registros mesmo quando têm nomes iguais.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 392.00 Tm (48 - } // Encerra o laço for-each; termina a repetição que processa os elementos da coleção.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 379.00 Tm (49 - } catch \(SQLException e\) { // Fecha o bloco try anterior e inicia o tratamento de uma SQLException; a variável e recebe a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 369.00 Tm (falha JDBC para que a aplicação apresente uma mensagem em vez de terminar sem tratamento.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 356.00 Tm (50 - JOptionPane.showMessageDialog\(this, "Não foi possível carregar os registros: " + e.getMessage\(\)\); // Exibe uma mensagem) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 346.00 Tm (ao usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 333.00 Tm (51 - } // Encerra o bloco try; a partir daqui começa o tratamento de exceções ou continua a instrução posterior ao try.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 320.00 Tm (52 - } // Encerra o corpo do método `private void atualizarLista\(\)`; a execução desse método termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 307.00 Tm (53 - private void adicionarRegistro\(\) { // Inicia o bloco de código associado à declaração ou estrutura de controle escrita) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 297.00 Tm (nesta linha; as instruções seguintes pertencem a esse escopo até seu encerramento.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 284.00 Tm (54 - try { // Inicia uma região protegida; se uma operação dentro dela lançar uma exceção prevista, o catch correspondente) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 274.00 Tm (tratará a falha.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 261.00 Tm (55 - Fornecedor novo = lerDados\(0, null\); // Avalia a expressão `lerDados\(0, null\)` e armazena o resultado em `Fornecedor) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 251.00 Tm (novo`; neste ponto o programa guarda esse valor para utilizá-lo nas instruções seguintes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 238.00 Tm (56 - if \(novo == null\) return; // Avalia a condição escrita entre parênteses; o comando associado só é executado quando o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 228.00 Tm (resultado da expressão é verdadeiro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 215.00 Tm (57 - dao.cadastrar\(novo\); // Entrega o objeto novo ao método cadastrar\(\) do DAO, que grava seus campos na tabela SQLite por) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 205.00 Tm (meio de INSERT.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 192.00 Tm (58 - JOptionPane.showMessageDialog\(this, "Fornecedor cadastrado."\); // Exibe uma mensagem ao usuário com o resultado da) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 182.00 Tm (operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 169.00 Tm (59 - atualizarLista\(\); // Executa novamente a consulta e atualiza a lista visual para que a tela mostre o estado mais recente) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 159.00 Tm (do banco após a operação.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 146.00 Tm (60 - } catch \(NumberFormatException e\) { // Fecha o bloco try anterior e inicia o tratamento de NumberFormatException; essa) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 136.00 Tm (captura permite avisar que um campo numérico foi preenchido com texto ou formato inválido.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 123.00 Tm (61 - JOptionPane.showMessageDialog\(this, "Confira os campos numéricos e informe valores válidos."\); // Exibe uma mensagem ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 113.00 Tm (usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 100.00 Tm (62 - } catch \(SQLException e\) { // Fecha o bloco try anterior e inicia o tratamento de uma SQLException; a variável e recebe a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 90.00 Tm (falha JDBC para que a aplicação apresente uma mensagem em vez de terminar sem tratamento.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 77.00 Tm (63 - JOptionPane.showMessageDialog\(this, "Erro ao cadastrar o fornecedor. " + e.getMessage\(\)\); // Exibe uma mensagem ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 67.00 Tm (usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 54.00 Tm (64 - } // Encerra o bloco try; a partir daqui começa o tratamento de exceções ou continua a instrução posterior ao try.) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 9) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 9289 >>
+stream
+BT /F2 10 Tf 1 0 0 1 42.00 795.00 Tm (Loja de Roupa — continuação) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 773.00 Tm (65 - } // Encerra o corpo do método `private void adicionarRegistro\(\)`; a execução desse método termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 760.00 Tm (66 - private void editarRegistro\(\) { // Inicia o bloco de código associado à declaração ou estrutura de controle escrita nesta) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 750.00 Tm (linha; as instruções seguintes pertencem a esse escopo até seu encerramento.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 737.00 Tm (67 - int indice = lista.getSelectedIndex\(\); // Obtém o índice da linha selecionada na JList; o resultado é -1 quando nenhuma) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 727.00 Tm (linha foi selecionada.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 714.00 Tm (68 - if \(indice < 0\) { JOptionPane.showMessageDialog\(this, "Selecione um registro para editar."\); return; } // Exibe uma) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 704.00 Tm (mensagem ao usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 691.00 Tm (69 - try { // Inicia uma região protegida; se uma operação dentro dela lançar uma exceção prevista, o catch correspondente) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 681.00 Tm (tratará a falha.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 668.00 Tm (70 - Fornecedor atual = registros.get\(indice\); // Busca na lista registros o objeto que ocupa o mesmo índice selecionado na) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 658.00 Tm (JList, recuperando todos os seus dados para editar ou remover.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 645.00 Tm (71 - Fornecedor alterado = lerDados\(atual.getId\(\), atual\); // Avalia a expressão `lerDados\(atual.getId\(\), atual\)` e armazena o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 635.00 Tm (resultado em `Fornecedor alterado`; neste ponto o programa guarda esse valor para utilizá-lo nas instruções seguintes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 622.00 Tm (72 - if \(alterado == null\) return; // Avalia a condição escrita entre parênteses; o comando associado só é executado quando o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 612.00 Tm (resultado da expressão é verdadeiro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 599.00 Tm (73 - dao.atualizar\(alterado\); // Entrega ao DAO o objeto alterado; o DAO executa UPDATE e usa o ID para modificar exatamente o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 589.00 Tm (registro selecionado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 576.00 Tm (74 - JOptionPane.showMessageDialog\(this, "Dados do fornecedor alterados."\); // Exibe uma mensagem ao usuário com o resultado) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 566.00 Tm (da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 553.00 Tm (75 - atualizarLista\(\); // Executa novamente a consulta e atualiza a lista visual para que a tela mostre o estado mais recente) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 543.00 Tm (do banco após a operação.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 530.00 Tm (76 - } catch \(NumberFormatException e\) { // Fecha o bloco try anterior e inicia o tratamento de NumberFormatException; essa) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 520.00 Tm (captura permite avisar que um campo numérico foi preenchido com texto ou formato inválido.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 507.00 Tm (77 - JOptionPane.showMessageDialog\(this, "Confira os campos numéricos e informe valores válidos."\); // Exibe uma mensagem ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 497.00 Tm (usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 484.00 Tm (78 - } catch \(SQLException e\) { // Fecha o bloco try anterior e inicia o tratamento de uma SQLException; a variável e recebe a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 474.00 Tm (falha JDBC para que a aplicação apresente uma mensagem em vez de terminar sem tratamento.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 461.00 Tm (79 - JOptionPane.showMessageDialog\(this, "Erro ao atualizar o fornecedor. " + e.getMessage\(\)\); // Exibe uma mensagem ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 451.00 Tm (usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 438.00 Tm (80 - } // Encerra o bloco try; a partir daqui começa o tratamento de exceções ou continua a instrução posterior ao try.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 425.00 Tm (81 - } // Encerra o corpo do método `private void editarRegistro\(\)`; a execução desse método termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 412.00 Tm (82 - private void removerRegistro\(\) { // Inicia o bloco de código associado à declaração ou estrutura de controle escrita) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 402.00 Tm (nesta linha; as instruções seguintes pertencem a esse escopo até seu encerramento.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 389.00 Tm (83 - int indice = lista.getSelectedIndex\(\); // Obtém o índice da linha selecionada na JList; o resultado é -1 quando nenhuma) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 379.00 Tm (linha foi selecionada.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 366.00 Tm (84 - if \(indice < 0\) { JOptionPane.showMessageDialog\(this, "Selecione um registro para remover."\); return; } // Exibe uma) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 356.00 Tm (mensagem ao usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 343.00 Tm (85 - Fornecedor selecionado = registros.get\(indice\); // Busca na lista registros o objeto que ocupa o mesmo índice selecionado) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 333.00 Tm (na JList, recuperando todos os seus dados para editar ou remover.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 320.00 Tm (86 - int confirmacao = JOptionPane.showConfirmDialog\(this, "Remover o registro ID " + selecionado.getId\(\) + "?", "Confirmar) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 310.00 Tm (remoção", JOptionPane.YES_NO_OPTION\); // Exibe uma pergunta de confirmação antes da exclusão e devolve a opção escolhida pelo) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 300.00 Tm (usuário para decidir se o DAO será chamado.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 287.00 Tm (87 - if \(confirmacao != JOptionPane.YES_OPTION\) return; // Compara a resposta do diálogo com a opção Sim; somente quando forem) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 277.00 Tm (iguais o código continua para excluir o registro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 264.00 Tm (88 - try { // Inicia uma região protegida; se uma operação dentro dela lançar uma exceção prevista, o catch correspondente) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 254.00 Tm (tratará a falha.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 241.00 Tm (89 - dao.excluir\(selecionado.getId\(\)\); // Chama o método excluir\(\) do DAO passando o ID do registro selecionado, para que o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 231.00 Tm (banco remova a linha correspondente.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 218.00 Tm (90 - JOptionPane.showMessageDialog\(this, "Fornecedor removido."\); // Exibe uma mensagem ao usuário com o resultado da operação) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 208.00 Tm (ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 195.00 Tm (91 - atualizarLista\(\); // Executa novamente a consulta e atualiza a lista visual para que a tela mostre o estado mais recente) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 185.00 Tm (do banco após a operação.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 172.00 Tm (92 - } catch \(SQLException e\) { // Fecha o bloco try anterior e inicia o tratamento de uma SQLException; a variável e recebe a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 162.00 Tm (falha JDBC para que a aplicação apresente uma mensagem em vez de terminar sem tratamento.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 149.00 Tm (93 - JOptionPane.showMessageDialog\(this, "Erro ao remover e fornecedor. " + e.getMessage\(\)\); // Exibe uma mensagem ao usuário) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 139.00 Tm (com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 126.00 Tm (94 - } // Encerra o bloco try; a partir daqui começa o tratamento de exceções ou continua a instrução posterior ao try.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 113.00 Tm (95 - } // Encerra o corpo do método `private void removerRegistro\(\)`; a execução desse método termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 100.00 Tm (96 - private Fornecedor lerDados\(int id, Fornecedor atual\) { // Inicia o bloco de código associado à declaração ou estrutura) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 90.00 Tm (de controle escrita nesta linha; as instruções seguintes pertencem a esse escopo até seu encerramento.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 77.00 Tm (97 - JTextField campo_razaoSocial = new JTextField\(atual == null ? "" : String.valueOf\(atual.getRazaoSocial\(\)\), 18\); // Cria o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 67.00 Tm (campo de entrada `campo_razaoSocial`. No cadastro ele começa vazio; na edição recebe como texto o valor atual do atributo, e a) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 57.00 Tm (largura preferencial é de 18 colunas.) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 10) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 9970 >>
+stream
+BT /F2 10 Tf 1 0 0 1 42.00 795.00 Tm (Loja de Roupa — continuação) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 773.00 Tm (98 - JTextField campo_cnpj = new JTextField\(atual == null ? "" : String.valueOf\(atual.getCnpj\(\)\), 18\); // Cria o campo de) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 763.00 Tm (entrada `campo_cnpj`. No cadastro ele começa vazio; na edição recebe como texto o valor atual do atributo, e a largura) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 753.00 Tm (preferencial é de 18 colunas.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 740.00 Tm (99 - JTextField campo_telefone = new JTextField\(atual == null ? "" : String.valueOf\(atual.getTelefone\(\)\), 18\); // Cria o campo) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 730.00 Tm (de entrada `campo_telefone`. No cadastro ele começa vazio; na edição recebe como texto o valor atual do atributo, e a largura) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 720.00 Tm (preferencial é de 18 colunas.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 707.00 Tm (100 - JTextField campo_cidade = new JTextField\(atual == null ? "" : String.valueOf\(atual.getCidade\(\)\), 18\); // Cria o campo de) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 697.00 Tm (entrada `campo_cidade`. No cadastro ele começa vazio; na edição recebe como texto o valor atual do atributo, e a largura) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 687.00 Tm (preferencial é de 18 colunas.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 674.00 Tm (101 - JTextField campo_prazoEntregaDias = new JTextField\(atual == null ? "" : String.valueOf\(atual.getPrazoEntregaDias\(\)\),) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 664.00 Tm (18\); // Cria o campo de entrada `campo_prazoEntregaDias`. No cadastro ele começa vazio; na edição recebe como texto o valor) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 654.00 Tm (atual do atributo, e a largura preferencial é de 18 colunas.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 641.00 Tm (102 - JTextField campo_valorMedioCompra = new JTextField\(atual == null ? "" : String.valueOf\(atual.getValorMedioCompra\(\)\),) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 631.00 Tm (18\); // Cria o campo de entrada `campo_valorMedioCompra`. No cadastro ele começa vazio; na edição recebe como texto o valor) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 621.00 Tm (atual do atributo, e a largura preferencial é de 18 colunas.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 608.00 Tm (103 - JTextField campo_dataCadastro = new JTextField\(atual == null ? "" : String.valueOf\(atual.getDataCadastro\(\)\), 18\); //) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 598.00 Tm (Cria o campo de entrada `campo_dataCadastro`. No cadastro ele começa vazio; na edição recebe como texto o valor atual do) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 588.00 Tm (atributo, e a largura preferencial é de 18 colunas.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 575.00 Tm (104 - Object[] campos = { // Declara e inicia o vetor campos, que reúne todos os rótulos e campos de texto do formulário; esse) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 565.00 Tm (vetor será passado inteiro ao JOptionPane para mostrar os inputs simultaneamente.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 552.00 Tm (105 - "Razão Social \(Nome da empresa\):", campo_razaoSocial, // Acrescenta ao vetor campos o rótulo visível e a referência ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 542.00 Tm (JTextField correspondente; o JOptionPane usa esses pares para apresentar cada campo na mesma janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 529.00 Tm (106 - "CNPJ:", campo_cnpj, // Acrescenta ao vetor campos o rótulo visível e a referência ao JTextField correspondente; o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 519.00 Tm (JOptionPane usa esses pares para apresentar cada campo na mesma janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 506.00 Tm (107 - "Telefone:", campo_telefone, // Acrescenta ao vetor campos o rótulo visível e a referência ao JTextField correspondente;) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 496.00 Tm (o JOptionPane usa esses pares para apresentar cada campo na mesma janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 483.00 Tm (108 - "Cidade:", campo_cidade, // Acrescenta ao vetor campos o rótulo visível e a referência ao JTextField correspondente; o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 473.00 Tm (JOptionPane usa esses pares para apresentar cada campo na mesma janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 460.00 Tm (109 - "Prazo de entrega \(dias\):", campo_prazoEntregaDias, // Acrescenta ao vetor campos o rótulo visível e a referência ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 450.00 Tm (JTextField correspondente; o JOptionPane usa esses pares para apresentar cada campo na mesma janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 437.00 Tm (110 - "Valor média por compra:", campo_valorMedioCompra, // Acrescenta ao vetor campos o rótulo visível e a referência ao) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 427.00 Tm (JTextField correspondente; o JOptionPane usa esses pares para apresentar cada campo na mesma janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 414.00 Tm (111 - "Data do Cadastro:", campo_dataCadastro // Acrescenta ao vetor campos o rótulo visível e a referência ao JTextField) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 404.00 Tm (correspondente; o JOptionPane usa esses pares para apresentar cada campo na mesma janela.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 391.00 Tm (112 - }; // Fecha o vetor de componentes campos e finaliza sua declaração; o vetor completo passa a conter todos os rótulos e) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 381.00 Tm (campos que serão mostrados juntos no formulário.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 368.00 Tm (113 - int opcao = JOptionPane.showOptionDialog\(this, campos, id == 0 ? "Adicionar registro" : "Editar registro",) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 358.00 Tm (JOptionPane.DEFAULT_OPTION, JOptionPane.PLAIN_MESSAGE, null, new Object[] {"Salvar", "Cancelar"}, "Salvar"\); // Abre de uma só) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 348.00 Tm (vez o formulário com todos os rótulos e campos de texto; apresenta os botões Salvar e Cancelar. Salvar confirma os valores e) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 338.00 Tm (Cancelar fecha o formulário sem gravar. O título muda conforme seja cadastro ou edição.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 325.00 Tm (114 - if \(opcao != 0\) return null; // Verifica se a opção escolhida não foi a primeira \(Salvar\); se o usuário clicar em) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 315.00 Tm (Cancelar ou fechar o diálogo, o método devolve null e não grava alterações.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 302.00 Tm (115 - String texto_razaoSocial = campo_razaoSocial.getText\(\).trim\(\); // Avalia a expressão) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 292.00 Tm (`campo_razaoSocial.getText\(\).trim\(\)` e armazena o resultado em `String texto_razaoSocial`; neste ponto o programa guarda esse) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 282.00 Tm (valor para utilizá-lo nas instruções seguintes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 269.00 Tm (116 - String texto_cnpj = campo_cnpj.getText\(\).trim\(\); // Avalia a expressão `campo_cnpj.getText\(\).trim\(\)` e armazena o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 259.00 Tm (resultado em `String texto_cnpj`; neste ponto o programa guarda esse valor para utilizá-lo nas instruções seguintes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 246.00 Tm (117 - String texto_telefone = campo_telefone.getText\(\).trim\(\); // Avalia a expressão `campo_telefone.getText\(\).trim\(\)` e) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 236.00 Tm (armazena o resultado em `String texto_telefone`; neste ponto o programa guarda esse valor para utilizá-lo nas instruções) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 226.00 Tm (seguintes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 213.00 Tm (118 - String texto_cidade = campo_cidade.getText\(\).trim\(\); // Avalia a expressão `campo_cidade.getText\(\).trim\(\)` e armazena o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 203.00 Tm (resultado em `String texto_cidade`; neste ponto o programa guarda esse valor para utilizá-lo nas instruções seguintes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 190.00 Tm (119 - String texto_prazoEntregaDias = campo_prazoEntregaDias.getText\(\).trim\(\); // Avalia a expressão) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 180.00 Tm (`campo_prazoEntregaDias.getText\(\).trim\(\)` e armazena o resultado em `String texto_prazoEntregaDias`; neste ponto o programa) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 170.00 Tm (guarda esse valor para utilizá-lo nas instruções seguintes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 157.00 Tm (120 - String texto_valorMedioCompra = campo_valorMedioCompra.getText\(\).trim\(\); // Avalia a expressão) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 147.00 Tm (`campo_valorMedioCompra.getText\(\).trim\(\)` e armazena o resultado em `String texto_valorMedioCompra`; neste ponto o programa) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 137.00 Tm (guarda esse valor para utilizá-lo nas instruções seguintes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 124.00 Tm (121 - String texto_dataCadastro = campo_dataCadastro.getText\(\).trim\(\); // Avalia a expressão) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 114.00 Tm (`campo_dataCadastro.getText\(\).trim\(\)` e armazena o resultado em `String texto_dataCadastro`; neste ponto o programa guarda) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 104.00 Tm (esse valor para utilizá-lo nas instruções seguintes.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 91.00 Tm (122 - if \(texto_razaoSocial.isEmpty\(\)\) { // Avalia a condição escrita entre parênteses; o comando associado só é executado) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 81.00 Tm (quando o resultado da expressão é verdadeiro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 68.00 Tm (123 - JOptionPane.showMessageDialog\(this, "Preencha todos os campos.", "Dados obrigatórios", JOptionPane.WARNING_MESSAGE\); //) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 58.00 Tm (Exibe uma mensagem ao usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 45.00 Tm (124 - return null; // Devolve o valor ou objeto indicado ao método que chamou esta rotina e encerra a execução do método) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 11) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 9225 >>
+stream
+BT /F2 10 Tf 1 0 0 1 42.00 795.00 Tm (Loja de Roupa — continuação) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 773.00 Tm (atual.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 760.00 Tm (125 - } // Encerra o bloco condicional; as instruções seguintes deixam de depender da condição testada nesse if.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 747.00 Tm (126 - if \(texto_cnpj.isEmpty\(\)\) { // Avalia a condição escrita entre parênteses; o comando associado só é executado quando o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 737.00 Tm (resultado da expressão é verdadeiro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 724.00 Tm (127 - JOptionPane.showMessageDialog\(this, "Preencha todos os campos.", "Dados obrigatórios", JOptionPane.WARNING_MESSAGE\); //) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 714.00 Tm (Exibe uma mensagem ao usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 701.00 Tm (128 - return null; // Devolve o valor ou objeto indicado ao método que chamou esta rotina e encerra a execução do método) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 691.00 Tm (atual.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 678.00 Tm (129 - } // Encerra o bloco condicional; as instruções seguintes deixam de depender da condição testada nesse if.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 665.00 Tm (130 - if \(texto_telefone.isEmpty\(\)\) { // Avalia a condição escrita entre parênteses; o comando associado só é executado quando) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 655.00 Tm (o resultado da expressão é verdadeiro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 642.00 Tm (131 - JOptionPane.showMessageDialog\(this, "Preencha todos os campos.", "Dados obrigatórios", JOptionPane.WARNING_MESSAGE\); //) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 632.00 Tm (Exibe uma mensagem ao usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 619.00 Tm (132 - return null; // Devolve o valor ou objeto indicado ao método que chamou esta rotina e encerra a execução do método) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 609.00 Tm (atual.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 596.00 Tm (133 - } // Encerra o bloco condicional; as instruções seguintes deixam de depender da condição testada nesse if.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 583.00 Tm (134 - if \(texto_cidade.isEmpty\(\)\) { // Avalia a condição escrita entre parênteses; o comando associado só é executado quando o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 573.00 Tm (resultado da expressão é verdadeiro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 560.00 Tm (135 - JOptionPane.showMessageDialog\(this, "Preencha todos os campos.", "Dados obrigatórios", JOptionPane.WARNING_MESSAGE\); //) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 550.00 Tm (Exibe uma mensagem ao usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 537.00 Tm (136 - return null; // Devolve o valor ou objeto indicado ao método que chamou esta rotina e encerra a execução do método) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 527.00 Tm (atual.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 514.00 Tm (137 - } // Encerra o bloco condicional; as instruções seguintes deixam de depender da condição testada nesse if.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 501.00 Tm (138 - if \(texto_prazoEntregaDias.isEmpty\(\)\) { // Avalia a condição escrita entre parênteses; o comando associado só é) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 491.00 Tm (executado quando o resultado da expressão é verdadeiro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 478.00 Tm (139 - JOptionPane.showMessageDialog\(this, "Preencha todos os campos.", "Dados obrigatórios", JOptionPane.WARNING_MESSAGE\); //) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 468.00 Tm (Exibe uma mensagem ao usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 455.00 Tm (140 - return null; // Devolve o valor ou objeto indicado ao método que chamou esta rotina e encerra a execução do método) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 445.00 Tm (atual.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 432.00 Tm (141 - } // Encerra o bloco condicional; as instruções seguintes deixam de depender da condição testada nesse if.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 419.00 Tm (142 - try { if \(Integer.parseInt\(texto_prazoEntregaDias\) < 0\) throw new NumberFormatException\(\); } // Converte o conteúdo do) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 409.00 Tm (campo em número inteiro; se o usuário digitar letras ou deixar um formato inválido, Java lança NumberFormatException e o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 399.00 Tm (cadastro/edição não é concluído.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 386.00 Tm (143 - catch \(NumberFormatException e\) { JOptionPane.showMessageDialog\(this, "Revise os valores numéricos.", "Valor inválido",) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 376.00 Tm (JOptionPane.ERROR_MESSAGE\); return null; } // Fecha o bloco try anterior e inicia o tratamento de NumberFormatException; essa) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 366.00 Tm (captura permite avisar que um campo numérico foi preenchido com texto ou formato inválido.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 353.00 Tm (144 - if \(texto_valorMedioCompra.isEmpty\(\)\) { // Avalia a condição escrita entre parênteses; o comando associado só é) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 343.00 Tm (executado quando o resultado da expressão é verdadeiro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 330.00 Tm (145 - JOptionPane.showMessageDialog\(this, "Preencha todos os campos.", "Dados obrigatórios", JOptionPane.WARNING_MESSAGE\); //) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 320.00 Tm (Exibe uma mensagem ao usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 307.00 Tm (146 - return null; // Devolve o valor ou objeto indicado ao método que chamou esta rotina e encerra a execução do método) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 297.00 Tm (atual.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 284.00 Tm (147 - } // Encerra o bloco condicional; as instruções seguintes deixam de depender da condição testada nesse if.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 271.00 Tm (148 - try { double valor_valorMedioCompra = Double.parseDouble\(texto_valorMedioCompra.replace\(',', '.'\)\); if) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 261.00 Tm (\(!Double.isFinite\(valor_valorMedioCompra\) || valor_valorMedioCompra < 0\) throw new NumberFormatException\(\); } // Converte o) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 251.00 Tm (conteúdo do campo em número decimal; a substituição de vírgula por ponto permite digitar decimais no formato usual em) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 241.00 Tm (português.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 228.00 Tm (149 - catch \(NumberFormatException e\) { JOptionPane.showMessageDialog\(this, "Revise os valores numéricos.", "Valor inválido",) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 218.00 Tm (JOptionPane.ERROR_MESSAGE\); return null; } // Fecha o bloco try anterior e inicia o tratamento de NumberFormatException; essa) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 208.00 Tm (captura permite avisar que um campo numérico foi preenchido com texto ou formato inválido.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 195.00 Tm (150 - if \(texto_dataCadastro.isEmpty\(\)\) { // Avalia a condição escrita entre parênteses; o comando associado só é executado) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 185.00 Tm (quando o resultado da expressão é verdadeiro.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 172.00 Tm (151 - JOptionPane.showMessageDialog\(this, "Preencha todos os campos.", "Dados obrigatórios", JOptionPane.WARNING_MESSAGE\); //) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 162.00 Tm (Exibe uma mensagem ao usuário com o resultado da operação ou a descrição do erro recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 149.00 Tm (152 - return null; // Devolve o valor ou objeto indicado ao método que chamou esta rotina e encerra a execução do método) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 139.00 Tm (atual.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 126.00 Tm (153 - } // Encerra o bloco condicional; as instruções seguintes deixam de depender da condição testada nesse if.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 113.00 Tm (154 - try { Date.valueOf\(texto_dataCadastro\); } // Converte o texto do campo para java.sql.Date; o valor precisa estar no) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 103.00 Tm (formato AAAA-MM-DD para ser aceito.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 90.00 Tm (155 - catch \(IllegalArgumentException e\) { JOptionPane.showMessageDialog\(this, "Use a data AAAA-MM-DD.", "Data inválida",) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 80.00 Tm (JOptionPane.ERROR_MESSAGE\); return null; } // Exibe uma mensagem ao usuário com o resultado da operação ou a descrição do erro) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 70.00 Tm (recebido, sem solicitar novos dados.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 57.00 Tm (156 - return new Fornecedor\(id, texto_razaoSocial, texto_cnpj, texto_telefone, texto_cidade,) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 47.00 Tm (Integer.parseInt\(texto_prazoEntregaDias\), Double.parseDouble\(texto_valorMedioCompra.replace\(',', '.'\)\),) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 12) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+29 0 obj
+<< /Length 1809 >>
+stream
+BT /F2 10 Tf 1 0 0 1 42.00 795.00 Tm (Loja de Roupa — continuação) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 773.00 Tm (Date.valueOf\(texto_dataCadastro\)\); // Converte o conteúdo do campo em número inteiro; se o usuário digitar letras ou deixar um) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 763.00 Tm (formato inválido, Java lança NumberFormatException e o cadastro/edição não é concluído.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 750.00 Tm (157 - } // Encerra o corpo do método `private Fornecedor lerDados\(int id, Fornecedor atual\)`; a execução desse método termina) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 740.00 Tm (neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 727.00 Tm (158 - public static void main\(String[] args\) { // Declara o método `main`; sua assinatura informa o tipo de retorno, o nome e) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 717.00 Tm (os parâmetros recebidos para executar a tarefa indicada pelo método.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 704.00 Tm (159 - SwingUtilities.invokeLater\(\(\) -> new App\(\).setVisible\(true\)\); // Agenda a criação da janela na fila de eventos do Swing;) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 694.00 Tm (quando essa tarefa for executada, cria um objeto App e chama setVisible\(true\) para exibir a tela principal.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 681.00 Tm (160 - } // Encerra o corpo do método `public static void main\(String[] args\)`; a execução desse método termina neste ponto.) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 668.00 Tm (161 - } // Encerra o corpo da classe declarada em `public class App extends JFrame {`; depois desta chave não pertencem mais à) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 42.00 658.00 Tm (classe os campos e métodos definidos acima.) Tj ET
+BT /F1 7 Tf 1 0 0 1 42.00 25.00 Tm (Loja de Roupa — Relatório de código) Tj ET
+BT /F1 7 Tf 1 0 0 1 503.28 25.00 Tm (Página 13) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+xref
+0 31
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000205 00000 n 
+0000000302 00000 n 
+0000000404 00000 n 
+0000000871 00000 n 
+0000001013 00000 n 
+0000004001 00000 n 
+0000004143 00000 n 
+0000013863 00000 n 
+0000014006 00000 n 
+0000014942 00000 n 
+0000015086 00000 n 
+0000024354 00000 n 
+0000024498 00000 n 
+0000033685 00000 n 
+0000033829 00000 n 
+0000041227 00000 n 
+0000041371 00000 n 
+0000050027 00000 n 
+0000050171 00000 n 
+0000059291 00000 n 
+0000059435 00000 n 
+0000068777 00000 n 
+0000068921 00000 n 
+0000078944 00000 n 
+0000079088 00000 n 
+0000088366 00000 n 
+0000088510 00000 n 
+0000090372 00000 n 
+trailer
+<< /Size 31 /Root 1 0 R >>
+startxref
+90516
+%%EOF
